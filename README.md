@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ethan 👋
 
-<!--
-**Ethan2567/Ethan2567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer
 
-Here are some ideas to get you started:
+🎓 B.S. Computer Science Major in Game Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+🎮 Gameplay Programming
+
+🌍 Level Design
+
+🎨 Environmental Storytelling
+
+💻 Software Development
+
+## Tech Stack
+
+- Python
+- FastAPI
+- TypeScript
+- Vue.js
+- Unity
+- Unreal Engine 5
+- PostgreSQL
+- Git
+
+## Current Focus
+
+Growing as a game developer and software developer with a focus on level design, environmental storytelling, and creating engaging interactive experiences.
