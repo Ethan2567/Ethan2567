@@ -2,17 +2,19 @@
 
 Software Developer
 
-🎓 B.S. Computer Science Major in Game Development
+Passionate about combining software development and game development to create engaging interactive experiences.
+
+B.S. Computer Science Major in Game Development
 
 ## Interests
 
-🎮 Gameplay Programming
+Gameplay Programming
 
-🌍 Level Design
+Level Design
 
-🎨 Environmental Storytelling
+Environmental Storytelling
 
-💻 Software Development
+Software Engineering
 
 ## Tech Stack
 
@@ -27,4 +29,4 @@ Software Developer
 
 ## Current Focus
 
-Growing as a game developer and software developer with a focus on level design, environmental storytelling, and creating engaging interactive experiences.
+Continuously improving my skills in software development and game development, with a focus on level design, environmental storytelling, and creating engaging interactive experiences.
